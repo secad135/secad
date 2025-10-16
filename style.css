@@ -1,0 +1,13 @@
+        body {
+            /* direction: rtl; */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: large;
+            background-color: lightgray;
+        }
+
+        input,
+        select {
+            height: 45px;
+            font-size: large;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
